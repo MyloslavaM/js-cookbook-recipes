@@ -7,7 +7,8 @@ if (!apiKey) {
   );
 }
 
-const url = `https://api.nasa.gov/planetary/apod?api_key=${apiKey}`;
+// Using NASA NeoWs endpoint (planetary/apod currently returns 503 on NASA's side)
+const url = `https://api.nasa.gov/neo/rest/v1/feed/today?api_key=${apiKey}`;
 
 //basic example
 async function fetchRequest() {
