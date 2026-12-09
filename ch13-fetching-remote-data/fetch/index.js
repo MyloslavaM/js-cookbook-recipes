@@ -3,11 +3,10 @@ import process from "node:process";
 const apiKey = process.env.API_KEY;
 if (!apiKey) {
   throw new Error(
-    "Missing API_KEY. Run with: node --env-file=.env ch13-fetching-remote-data/index.js"
+    "Missing API_KEY. Run with: node --env-file=.env ch13-fetching-remote-data/index.js",
   );
 }
 
-// Using NASA NeoWs endpoint (planetary/apod currently returns 503 on NASA's side)
 const url = `https://api.nasa.gov/neo/rest/v1/feed/today?api_key=${apiKey}`;
 
 //basic example

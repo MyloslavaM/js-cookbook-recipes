@@ -22,7 +22,8 @@
   "homepage": "https://github.com/MyloslavaM/js-cookbook-recipes#readme",
   "dependencies": {
     "lite-server": "^2.6.1",
-    "lodash": "^4.18.1"
+    "lodash": "^4.18.1",
+    "xhr2": "^0.2.1"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
