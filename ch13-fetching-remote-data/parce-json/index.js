@@ -7,10 +7,10 @@ const obj = JSON.parse(jsonobj, (key, value) => {
     if (value === 0) {
       value = false;
     } else if (value === 1) {
-      vlaue === true;
+      value === true;
     }
   }
   return value;
 });
 
-console.log(obj.test3);
+console.log(obj.test2);
