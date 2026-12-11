@@ -7,3 +7,4 @@ async function fetchImage() {
   const img = document.getElementById("result");
   img.src = URL.createObjectURL(blob);
 }
+fetchImage();
