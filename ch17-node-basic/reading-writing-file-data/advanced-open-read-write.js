@@ -1,4 +1,5 @@
 import fs from "fs";
+import { Buffer } from "buffer";
 
 fs.open("newfile.txt", "a+", (err, fd) => {
   if (err) {
