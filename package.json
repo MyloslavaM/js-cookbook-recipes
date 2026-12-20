@@ -21,6 +21,7 @@
   },
   "homepage": "https://github.com/MyloslavaM/js-cookbook-recipes#readme",
   "dependencies": {
+    "cheerio": "^1.2.0",
     "commander": "^15.1.0",
     "cors": "^2.8.6",
     "dotenv": "^18.0.10",
