@@ -38,7 +38,8 @@
     "puppeteer": "^26.3.0",
     "uglify-js": "^3.19.3",
     "ws": "^8.23.2",
-    "xhr2": "^0.2.1"
+    "xhr2": "^0.2.1",
+    "xmlbuilder": "^15.1.1"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
