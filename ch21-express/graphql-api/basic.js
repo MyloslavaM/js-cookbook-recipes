@@ -1,5 +1,5 @@
 import express from "express";
-import passport from "passport";
+import process from "node:process";
 import { ApolloServer, gql } from "apollo-server-express";
 
 const port = process.env.PORT || "3000";
