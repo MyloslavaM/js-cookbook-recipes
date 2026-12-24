@@ -1,0 +1,24 @@
+doctype html
+html
+  head
+    title #{user.username}'s Profile
+  body
+    if user.photos && user.photos.length
+      img(src=user.photos[0].value, alt=user.username, width="80", height="80")
+    p
+      | ID: #{user.id}
+      br
+      | Username: #{user.username}
+      br
+      | Name: #{user.displayName || "N/A"}
+      br
+      if user.emails && user.emails.length
+        | Email: #{user.emails[0].value}
+        br
+      if user.profileUrl
+        | GitHub: 
+        a(href=user.profileUrl, target="_blank") #{user.profileUrl}
+    p
+      a(href="/") Home
+      |  | 
+      a(href="/logout") Logout

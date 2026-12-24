@@ -1,0 +1,17 @@
+doctype html
+html
+  head
+    title GitHub OAuth Home
+  body
+    if !user
+      p
+        | Welcome! Please 
+        a(href="/login") log in
+        | .
+    else
+      p
+        | Hello, #{user.username}. View your 
+        a(href="/profile") profile
+        |  or 
+        a(href="/logout") logout
+        | .

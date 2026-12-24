@@ -1,0 +1,13 @@
+{
+  "name": "oauth-framework",
+  "version": "1.0.0",
+  "description": "GitHub OAuth 2.0 examples with Express and Passport",
+  "type": "module",
+  "scripts": {
+    "passport-github": "node --watch passport-github-example/index.js",
+    "github-oauth": "node --watch github-oauth-2/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
